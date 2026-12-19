@@ -2,9 +2,10 @@
 
 REST API for **PizzaHub** — a role-based pizza ordering and delivery platform handling menu browsing, orders, vendor subscription upgrades (Stripe), and admin moderation.
 
-**Live API:** `<your-render-or-railway-url>`  
-**Client Repo:** `<your-client-github-repo-url>`  
-**Server Repo:** `https://github.com/mddelowarhossain100332-collab/pizzahub-sever-9`
+Live link:https://pizzahub-client-9.vercel.app/
+Live API:https://pizzahub-sever-9.vercel.app
+Client Repo:https://github.com/mddelowarhossain100332-collab/pizzahub-client-9
+Server Repo:https://github.com/mddelowarhossain100332-collab/pizzahub-sever-9
 
 ---
 
